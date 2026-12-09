@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="blush">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ФЛЁР — краткое описание</title>
+<meta name="description" content="Описание в 140 символов: что делаем, где, сколько стоит.">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#F7F4EF">
+<link rel="canonical" href="https://wyhahx.github.io/АДРЕС/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:site_name" content="ФЛЁР">
+<meta property="og:title" content="ФЛЁР — краткое описание">
+<meta property="og:description" content="Описание в 140 символов.">
+<meta property="og:image" content="img/hero.jpg">
+<meta property="og:url" content="https://wyhahx.github.io/АДРЕС/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@400;500;600&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="themes.css">
+<style>
+:root{
+  --gut:clamp(18px,4vw,64px);
+  --ease:cubic-bezier(.22,.61,.36,1);
+  --r-card:16px;
+  --r-btn:999px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{background:var(--bg);color:var(--ink);font-family:var(--font-sans);
+  font-size:clamp(15.5px,1.05vw,17px);line-height:1.6;overflow-x:hidden;
+  -webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit;text-decoration:none}
+::selection{background:var(--accent);color:#fff}
+a:focus-visible,button:focus-visible{outline:2px solid var(--accent-d);outline-offset:3px;border-radius:4px}
+
+/* ===== NAV ===== */
+.top{position:fixed;inset:0 0 auto 0;z-index:90;display:flex;align-items:center;
+  justify-content:space-between;gap:20px;padding:18px var(--gut);transition:.4s var(--ease)}
+.top.on{background:var(--bg-nav);backdrop-filter:blur(14px);
+  border-bottom:1px solid var(--line);padding-top:12px;padding-bottom:12px}
+.mark{font-family:var(--font-display);font-size:17px;letter-spacing:.1em;font-weight:600}
+.nav{display:flex;gap:22px;list-style:none}
+.nav a{font-size:13px;letter-spacing:.04em;color:var(--muted);transition:.25s;
+  padding:8px 0;border-bottom:1px solid transparent}
+.nav a:hover{color:var(--ink);border-bottom-color:var(--accent)}
+.tel{font-family:var(--font-display);font-size:14px;font-weight:500;padding:10px 0;white-space:nowrap}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;
+  min-height:50px;padding:0 26px;border-radius:var(--r-btn);font-size:14px;font-weight:500;
+  font-family:var(--font-sans);letter-spacing:.01em;transition:.3s var(--ease);
+  border:1px solid transparent;cursor:pointer}
+.btn-fill{background:var(--accent);color:#fff;box-shadow:0 10px 26px -14px var(--accent-shadow)}
+.btn-fill:hover{background:var(--accent-d);transform:translateY(-2px)}
+.btn-line{border-color:var(--ink);color:var(--ink)}
+.btn-line:hover{background:var(--ink);color:var(--bg)}
+.burger{display:none;background:none;border:0;width:44px;height:44px;cursor:pointer;
+  flex-direction:column;justify-content:center;align-items:center;gap:5px}
+.burger span{width:22px;height:1.5px;background:var(--ink);display:block}
+
+/* ===== HERO ===== */
+.hero{position:relative;min-height:100svh;display:flex;align-items:flex-end;
+  overflow:hidden;padding-bottom:clamp(34px,6vh,70px)}
+.hero-img{position:absolute;inset:0;z-index:0}
+.hero-img img{width:100%;height:100%;object-fit:cover;object-position:center}
+.hero-img::after{content:'';position:absolute;inset:0;background:var(--hero-veil)}
+.hero-in{position:relative;z-index:2;width:100%;padding:0 var(--gut);color:var(--hero-ink)}
+.hero-lbl{font-size:11.5px;letter-spacing:.24em;text-transform:uppercase;
+  opacity:.86;margin-bottom:18px;display:flex;align-items:center;gap:12px}
+.hero-lbl::before{content:'';width:36px;height:1px;background:currentColor;opacity:.7}
+h1{font-family:var(--font-display);font-weight:500;font-size:clamp(30px,5.2vw,64px);
+  line-height:1.05;letter-spacing:-.03em;max-width:17ch;text-wrap:balance}
+.hero-lede{margin-top:20px;max-width:46ch;font-size:clamp(15px,1.25vw,18px);
+  line-height:1.55;opacity:.94;font-weight:300}
+.hero-acts{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.hero-acts .btn-line{border-color:rgba(255,255,255,.7);color:#fff}
+.hero-acts .btn-line:hover{background:#fff;color:var(--ink);border-color:#fff}
+.hero-facts{display:flex;flex-wrap:wrap;gap:clamp(20px,4vw,54px);
+  margin-top:clamp(28px,5vh,50px);padding-top:22px;border-top:1px solid rgba(255,255,255,.25)}
+.fact span{display:block;font-size:11px;letter-spacing:.16em;text-transform:uppercase;opacity:.72}
+.fact b{display:block;font-family:var(--font-display);font-weight:500;
+  font-size:clamp(17px,1.7vw,22px);margin-top:5px}
+
+/* HERO: вариант «центр» */
+.hero--center{align-items:center;text-align:center}
+.hero--center .hero-in{display:flex;flex-direction:column;align-items:center}
+.hero--center h1{max-width:20ch}
+.hero--center .hero-lbl::before{display:none}
+.hero--center .hero-acts{justify-content:center}
+.hero--center .hero-facts{justify-content:center;width:100%}
+
+/* HERO: вариант «сплит» */
+.hero--split{align-items:center;min-height:auto;padding-top:clamp(110px,14vh,180px);
+  padding-bottom:clamp(50px,7vh,90px)}
+.hero--split .hero-in{display:grid;grid-template-columns:1.05fr .95fr;
+  gap:clamp(24px,4vw,60px);align-items:center;color:var(--ink)}
+.hero--split .hero-img{position:relative;order:2;border-radius:var(--r-card);overflow:hidden;
+  aspect-ratio:4/5;align-self:stretch}
+.hero--split .hero-img::after{display:none}
+.hero--split .hero-lbl{color:var(--accent)}
+.hero--split .hero-facts{border-top-color:var(--line)}
+.hero--split .fact span{color:var(--muted)}
+.hero--split .hero-acts .btn-line{border-color:var(--ink);color:var(--ink)}
+
+/* ===== SECTIONS ===== */
+.sec{padding:clamp(58px,8vw,112px) var(--gut)}
+.head{margin-bottom:clamp(26px,4vw,44px)}
+.lbl{font-size:11.5px;letter-spacing:.22em;text-transform:uppercase;color:var(--accent);
+  display:flex;align-items:center;gap:12px;margin-bottom:14px}
+.lbl::before{content:'';width:30px;height:1px;background:var(--accent)}
+h2{font-family:var(--font-display);font-weight:500;font-size:clamp(23px,3.2vw,40px);
+  line-height:1.12;letter-spacing:-.02em}
+h2 em{font-style:normal;color:var(--accent)}
+.head p{margin-top:14px;color:var(--muted);max-width:52ch;font-weight:300}
+
+/* ===== ГАЛЕРЕЯ ===== */
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(12px,1.6vw,20px)}
+.card{position:relative;overflow:hidden;border-radius:var(--r-card);background:var(--bg2)}
+.card img{width:100%;aspect-ratio:1/1;object-fit:cover;transition:transform .8s var(--ease)}
+.card:hover img{transform:scale(1.045)}
+.card-cap{position:absolute;left:0;right:0;bottom:0;padding:38px 16px 14px;color:#fff;
+  background:linear-gradient(180deg,transparent,rgba(20,18,16,.82))}
+.card-cap b{display:block;font-family:var(--font-display);font-weight:500;font-size:15px}
+.card-cap span{display:block;font-size:12.5px;opacity:.85;margin-top:2px}
+.card.wide{grid-column:span 2}
+.card.wide img{aspect-ratio:2/1}
+
+/* ===== ЦЕНЫ ===== */
+.price{background:var(--bg2)}
+.prows{margin-top:clamp(22px,3vw,36px);border-top:1px solid var(--line)}
+.prow{display:grid;grid-template-columns:1fr auto;gap:18px;align-items:baseline;
+  padding:clamp(16px,2.2vw,24px) 0;border-bottom:1px solid var(--line)}
+.prow em{font-style:normal;display:block;font-family:var(--font-display);font-weight:500;
+  font-size:clamp(16px,1.7vw,21px)}
+.prow small{display:block;color:var(--muted);font-size:13.5px;margin-top:5px;font-weight:300}
+.prow b{font-family:var(--font-display);font-weight:600;font-size:clamp(17px,1.9vw,24px);
+  white-space:nowrap;font-variant-numeric:tabular-nums;color:var(--accent)}
+.prow.hot{background:var(--accent-soft);padding-left:14px;padding-right:14px;border-radius:10px}
+.tag{display:inline-block;font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;
+  color:var(--accent);border:1px solid var(--accent);border-radius:99px;padding:2px 9px;
+  margin-left:8px;vertical-align:middle;font-family:var(--font-sans);font-weight:500}
+
+/* ===== ШАГИ ===== */
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(14px,2vw,26px);
+  margin-top:clamp(24px,3vw,36px)}
+.step{padding-top:20px;border-top:2px solid var(--accent)}
+.step b{display:block;font-family:var(--font-display);font-size:clamp(24px,2.6vw,34px);
+  font-weight:500;color:var(--accent);line-height:1}
+.step strong{display:block;margin-top:12px;font-size:16px;font-weight:600}
+.step span{display:block;margin-top:7px;color:var(--muted);font-size:14px;font-weight:300;line-height:1.5}
+
+/* ===== СПЛИТ (фото + текст) ===== */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,4vw,60px);align-items:center}
+.split-img{overflow:hidden;border-radius:var(--r-card)}
+.split-img img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.split ul{list-style:none;margin-top:22px;display:grid;gap:14px}
+.split li{display:flex;gap:12px;font-size:15px;line-height:1.5}
+.split li::before{content:'';flex:0 0 7px;width:7px;height:7px;border-radius:50%;
+  background:var(--accent);margin-top:9px}
+.split p{margin-top:16px;color:var(--muted);font-weight:300;max-width:46ch}
+
+/* ===== ФИНАЛ ===== */
+.final{position:relative;padding:clamp(66px,11vw,140px) var(--gut);overflow:hidden;text-align:center}
+.final-img{position:absolute;inset:0;z-index:0}
+.final-img img{width:100%;height:100%;object-fit:cover}
+.final-img::after{content:'';position:absolute;inset:0;background:rgba(20,18,16,.74)}
+.final-in{position:relative;z-index:2;color:#fff;max-width:640px;margin:0 auto}
+.final h2{color:#fff}
+.final p{margin-top:16px;opacity:.9;font-weight:300}
+.final-acts{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin-top:28px}
+.final .btn-line{border-color:rgba(255,255,255,.7);color:#fff}
+.final .btn-line:hover{background:#fff;color:var(--ink);border-color:#fff}
+
+/* ===== FOOTER ===== */
+.foot{padding:32px var(--gut);border-top:1px solid var(--line);display:flex;
+  justify-content:space-between;gap:18px;flex-wrap:wrap;font-size:13px;color:var(--muted)}
+.foot b{color:var(--ink);font-family:var(--font-display);font-weight:500;letter-spacing:.08em}
+
+/* ===== REVEAL ===== */
+.rv{opacity:0;transform:translateY(20px);
+  transition:opacity .7s var(--ease),transform .7s var(--ease)}
+.rv.in{opacity:1;transform:none}
+.d1{transition-delay:.07s} .d2{transition-delay:.14s} .d3{transition-delay:.21s}
+
+/* ===== АДАПТИВ ===== */
+@media(max-width:1000px){
+  .grid{grid-template-columns:repeat(2,1fr)}
+  .card.wide{grid-column:span 2}
+  .split{grid-template-columns:1fr}
+  .split-img{order:-1}
+  .hero--split .hero-in{grid-template-columns:1fr}
+  .hero--split .hero-img{order:-1;aspect-ratio:4/3}
+}
+@media(max-width:760px){
+  .nav,.top .btn{display:none}
+  .burger{display:flex}
+  .hero{min-height:92svh;padding-top:100px}
+  h1{max-width:none}
+  .hero-acts .btn{flex:1 1 100%}
+  .steps{grid-template-columns:1fr}
+  .prow{grid-template-columns:1fr;gap:6px}
+  .prow b{font-size:17px}
+  .foot{flex-direction:column;gap:8px}
+}
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .rv{opacity:1;transform:none;transition:none}
+  *{transition:none!important;animation:none!important}
+}
+</style>
+</head>
+<body>
+
+<header class="top" id="top">
+  <a class="mark" href="#top">ФЛЁР</a>
+  <nav aria-label="Навигация">
+    <ul class="nav">
+      <li><a href="#gallery">Работы</a></li>
+      <li><a href="#price">Цены</a></li>
+      <li><a href="#about">О нас</a></li>
+      <li><a href="#contacts">Контакты</a></li>
+    </ul>
+  </nav>
+  <a class="tel" href="tel:+70000000000">+7 000 000-00-00</a>
+  <a class="btn btn-fill" href="#contacts">Записаться</a>
+  <button class="burger" id="burger" type="button" aria-label="Меню" aria-expanded="false"><span></span><span></span></button>
+</header>
+
+<main>
+
+<section class="hero" id="top">
+  <div class="hero-img">
+    <img src="img/hero.jpg" alt="Главный кадр" width="1600" height="1067" fetchpriority="high">
+  </div>
+  <div class="hero-in">
+    <div class="hero-lbl">Город · короткая суть</div>
+    <h1>Букет, который не стыдно подарить</h1>
+    <p class="hero-lede">Одно-два предложения: что делаем, чем отличаемся, почему к нам.</p>
+    <div class="hero-acts">
+      <a class="btn btn-fill" href="#price">Смотреть цены</a>
+      <a class="btn btn-line" href="#contacts">Связаться</a>
+    </div>
+    <div class="hero-facts">
+      <div class="fact"><span>Факт</span><b>значение</b></div>
+      <div class="fact"><span>Факт</span><b>значение</b></div>
+      <div class="fact"><span>Факт</span><b>значение</b></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="gallery">
+  <div class="head rv">
+    <div class="lbl">Работы</div>
+    <h2>Что <em>есть</em></h2>
+    <p>Короткая подпись к галерее: что здесь собрано и почему.</p>
+  </div>
+  <div class="grid">
+    <figure class="card rv"><img src="img/i1.jpg" alt="" width="1100" height="1100" loading="lazy"><figcaption class="card-cap"><b>Название</b><span>подпись</span></figcaption></figure>
+    <figure class="card rv d1"><img src="img/i2.jpg" alt="" width="1100" height="1100" loading="lazy"><figcaption class="card-cap"><b>Название</b><span>подпись</span></figcaption></figure>
+    <figure class="card rv d2"><img src="img/i3.jpg" alt="" width="1100" height="1100" loading="lazy"><figcaption class="card-cap"><b>Название</b><span>подпись</span></figcaption></figure>
+    <figure class="card rv"><img src="img/i4.jpg" alt="" width="1100" height="1100" loading="lazy"><figcaption class="card-cap"><b>Название</b><span>подпись</span></figcaption></figure>
+    <figure class="card wide rv d1"><img src="img/i5.jpg" alt="" width="1100" height="1100" loading="lazy"><figcaption class="card-cap"><b>Название</b><span>подпись</span></figcaption></figure>
+    <figure class="card rv d2"><img src="img/i6.jpg" alt="" width="1100" height="1100" loading="lazy"><figcaption class="card-cap"><b>Название</b><span>подпись</span></figcaption></figure>
+  </div>
+</section>
+
+<section class="sec price" id="price">
+  <div class="head rv">
+    <div class="lbl">Цены</div>
+    <h2>Сколько стоит</h2>
+    <p>Что входит в цену и от чего она зависит.</p>
+  </div>
+  <div class="prows">
+    <div class="prow rv"><div><em>Позиция 1</em><small>пояснение</small></div><b>0 ₽</b></div>
+    <div class="prow rv hot"><div><em>Позиция 2 <span class="tag">выбирают чаще</span></em><small>пояснение</small></div><b>0 ₽</b></div>
+    <div class="prow rv"><div><em>Позиция 3</em><small>пояснение</small></div><b>от 0 ₽</b></div>
+  </div>
+</section>
+
+<section class="sec" id="how">
+  <div class="head rv">
+    <div class="lbl">Как это работает</div>
+    <h2>Три шага</h2>
+  </div>
+  <div class="steps">
+    <div class="step rv"><b>1</b><strong>Пишете</strong><span>Что уточнить и что прислать.</span></div>
+    <div class="step rv d1"><b>2</b><strong>Согласуем</strong><span>Что происходит на этом шаге.</span></div>
+    <div class="step rv d2"><b>3</b><strong>Получаете</strong><span>Что человек получает в итоге.</span></div>
+  </div>
+</section>
+
+<section class="sec" id="about" style="padding-top:0">
+  <div class="split">
+    <div class="split-img rv">
+      <img src="img/about.jpg" alt="" width="1100" height="1100" loading="lazy">
+    </div>
+    <div>
+      <div class="lbl rv">О нас</div>
+      <h2 class="rv d1">Коротко <em>о деле</em></h2>
+      <p class="rv d2">Абзац: кто мы, как работаем, чем отличаемся. Без «мы лучшие».</p>
+      <ul>
+        <li class="rv d1">Конкретный факт, который можно проверить</li>
+        <li class="rv d2">Ещё факт: срок, гарантия, условие</li>
+        <li class="rv d3">И ещё один — про людей или процесс</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="final" id="contacts">
+  <div class="final-img">
+    <img src="img/final.jpg" alt="" width="1100" height="1100" loading="lazy">
+  </div>
+  <div class="final-in">
+    <h2 class="rv">Напишите — ответим быстро</h2>
+    <p class="rv d1">Одна строка: что произойдёт после сообщения.</p>
+    <div class="final-acts rv d2">
+      <a class="btn btn-fill" href="https://t.me/IXOX0IX0X0">Написать в Telegram</a>
+      <a class="btn btn-line" href="https://vk.ru/id612269780">ВКонтакте</a>
+      <a class="btn btn-line" href="tel:+70000000000">Позвонить</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="foot">
+  <b>ФЛЁР</b>
+  <span>сфера · город</span>
+  <span>демо-макет · студия VLP</span>
+</footer>
+
+<script>
+(function(){
+  'use strict';
+  var items = [].slice.call(document.querySelectorAll('.rv'));
+  function reveal(){
+    var vh = window.innerHeight || document.documentElement.clientHeight;
+    for(var i = items.length - 1; i >= 0; i--){
+      var r = items[i].getBoundingClientRect();
+      if(r.top < vh * 0.92 && r.bottom > 0){
+        items[i].classList.add('in');
+        items.splice(i,1);
+      }
+    }
+  }
+  var nav = document.getElementById('top');
+  function onScroll(){
+    if(nav) nav.classList.toggle('on', window.scrollY > 40);
+    reveal();
+  }
+  window.addEventListener('scroll', onScroll, {passive:true});
+  window.addEventListener('resize', onScroll);
+  onScroll();
+  setTimeout(reveal, 100);
+
+  var burger = document.getElementById('burger');
+  var menu = document.querySelector('.nav');
+  if(burger && menu){
+    burger.addEventListener('click', function(){
+      var open = burger.getAttribute('aria-expanded') === 'true';
+      burger.setAttribute('aria-expanded', open ? 'false' : 'true');
+      if(open){ menu.removeAttribute('style'); }
+      else {
+        menu.style.cssText = 'display:flex;position:fixed;inset:70px 0 auto 0;' +
+          'flex-direction:column;gap:4px;background:var(--bg);' +
+          'padding:16px var(--gut) 22px;border-bottom:1px solid var(--line);z-index:85';
+      }
+    });
+    menu.addEventListener('click', function(e){
+      if(e.target.tagName === 'A'){
+        menu.removeAttribute('style');
+        burger.setAttribute('aria-expanded','false');
+      }
+    });
+  }
+})();
+</script>
+</body>
+</html>
